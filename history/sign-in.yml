@@ -1,7 +1,7 @@
 url: https://cognito-idp.us-west-2.amazonaws.com/us-west-2_YOiAMZ6gV/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 274
-lastUpdated: 2026-12-16T10:03:41.101Z
+responseTime: 72
+lastUpdated: 2026-12-17T02:59:12.149Z
 startTime: 2026-10-29T01:36:51.501Z
 generator: Upptime <https://github.com/upptime/upptime>
